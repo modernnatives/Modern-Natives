@@ -1,3 +1,44 @@
+# Release boundary: private research never belongs in this repository.
+# These patterns are a backstop. They do not replace reviewing the complete
+# diff and the commit history before anything is released.
+
+# Local research and working folders
+private/
+*.private.*
+drafts/
+workpapers/
+scratch/
+uploads/
+originals/
+
+# Archives. Release packages are committed unpacked so they can be reviewed.
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.tgz
+
+# Credentials and keys
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets.*
+.netrc
+.npmrc
+
+# Office lock files and operating-system clutter
+~$*
+.DS_Store
+Thumbs.db
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
