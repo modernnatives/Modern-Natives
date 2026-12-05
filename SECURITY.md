@@ -38,12 +38,14 @@ Copies made before removal, including forks and clones, may persist beyond the p
 
 ## Safeguards
 
-**Repository settings verified as enabled:** none yet. This list will name each setting once it has been confirmed in the repository's settings.
+**Repository settings verified as enabled** (December 5, 2026):
+
+- **Pull requests required for the main branch.** An active ruleset, "Require pull requests on main", requires every change to reach the main branch through a pull request. Confirmed by the maintainer and on the repository's public Rules page.
+- **Secret scanning.** Confirmed by the maintainer in the repository's settings.
 
 **Proposed repository settings, not yet verified:**
 
-- a rule requiring every change to reach the main branch through a pull request
-- secret scanning with push protection
+- push protection for secret scanning
 - private vulnerability reporting
 
 **Working practices:**
